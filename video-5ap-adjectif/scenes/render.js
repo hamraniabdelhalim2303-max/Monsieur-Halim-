@@ -13,7 +13,7 @@ const ex = (label = 'Exemples :') => `<span class="exl">${label}</span>`;
 const scenes = [
   { f: 'scene01-titre', photo: 'lion-majestueux', pos: '50% 35%', layout: 'title',
     body: `<div class="bigsign"><div class="t1">L'adjectif épithète<br>et l'adjectif attribut</div></div><div class="subsign">Les animaux sauvages · 5AP</div>` },
-  { f: 'scene02-objectifs', photo: 'singe', pos: '70% 50%', title: 'Aujourd\'hui, nous allons apprendre :',
+  { f: 'scene02-objectifs', photo: 'singe', pos: '70% 50%', title: 'Aujourd\'hui, nous allons apprendre\u00a0:', long: true,
     body: `<ul class="checks"><li>À reconnaître la nature des mots</li><li>À trouver l'adjectif</li><li>À distinguer l'adjectif <span class="hlepi">épithète</span> et l'adjectif <span class="hlatt">attribut</span></li></ul>` },
   { f: 'scene03-nature-des-mots', photo: 'elephant-petit', pos: '60% 50%', title: 'La nature des mots', layout: 'wide',
     body: `<div class="tags"><div class="tag t-nom">Nom<span class="ar">الاسم</span></div><div class="tag t-verbe">Verbe<span class="ar">الفعل</span></div><div class="tag t-adj">Adjectif<span class="ar">الصفة</span></div><div class="tag t-pro">Pronom personnel<span class="ar">الضمير</span></div></div>` },
@@ -24,8 +24,8 @@ const scenes = [
   { f: 'scene06-l-adjectif', photo: 'lionceau', pos: '65% 40%', title: 'L\'adjectif', ar: 'الصفة',
     body: `<p>C'est un mot qui donne des informations sur le nom.</p>${ex()}<p class="ex">un ${A('petit')} lion<br>un lion ${A('féroce')}</p>` },
   { f: 'scene07-le-pronom', photo: 'lionnes-lionceaux', pos: '60% 50%', title: 'Le pronom personnel', ar: 'الضمير',
-    body: `<p>C'est un mot qui remplace un nom.</p>${ex()}<p class="ex sm">Le lion → ${P('il')} · La lionne → ${P('elle')}<br>Les lions → ${P('ils')} · Les lionnes → ${P('elles')}</p>` },
-  { f: 'scene08-identifier', photo: 'lions-rocher', pos: '70% 50%', title: 'Identifier l\'adjectif dans une phrase',
+    body: `<p>C'est un mot qui remplace un nom.</p>${ex()}<p class="ex sm">Le lion → ${P('il')}<br>La lionne → ${P('elle')}<br>Les lions → ${P('ils')}<br>Les lionnes → ${P('elles')}</p>` },
+  { f: 'scene08-identifier', photo: 'lions-rocher', pos: '70% 50%', title: 'Identifier l\'adjectif dans une phrase', long: true,
     body: `<p class="q">Comment est le lion ?</p>${ex('Exemple :')}<p class="ex">Le lion est ${A('fort')}.</p><div class="answer">L'adjectif : <span class="chip adjchip">fort</span></div>` },
   { f: 'scene09-epithete', photo: 'girafes', pos: '65% 50%', title: 'L\'adjectif épithète',
     body: `<p>Il est placé <b>directement à côté du nom</b>, sans verbe entre les deux.</p>${ex('Exemple :')}<p class="ex">La ${N('girafe')} ${EP('élégante')}.</p><div class="answer"><span class="chip epichip">ÉPITHÈTE</span></div>` },
@@ -61,6 +61,7 @@ body{width:1920px;height:1080px;overflow:hidden;font-family:"Nunito",sans-serif;
   font:800 66px/1.1 "Baloo 2","Nunito",sans-serif;color:#3B2410;display:flex;align-items:center;gap:26px}
 .sign::before,.sign::after{content:"";position:absolute;top:18px;width:14px;height:14px;border-radius:50%;background:#7A4B22;box-shadow:inset 0 2px 2px rgba(0,0,0,.4)}
 .sign::before{left:18px}.sign::after{right:18px}
+.sign.long{font-size:54px;white-space:nowrap}
 .sign .ar{font:700 56px "Cairo",sans-serif;direction:rtl;color:#5A3517}
 .panel{position:absolute;left:80px;top:250px;width:960px;max-height:780px;background:rgba(250,246,236,.95);border-radius:34px;padding:56px 64px;
   box-shadow:0 18px 50px rgba(0,0,0,.30);display:flex;flex-direction:column;gap:30px;justify-content:center}
@@ -115,7 +116,7 @@ b{font-weight:900}
 function html(s) {
   const img = 'data:image/jpeg;base64,' + fs.readFileSync(path.join(DIR, 'photos', s.photo + '.jpg')).toString('base64');
   const layout = s.layout || 'std';
-  const titleSign = s.title ? `<div class="sign">${s.title}${s.ar ? `<span class="ar">(${s.ar})</span>` : ''}</div>` : '';
+  const titleSign = s.title ? `<div class="sign${s.long ? ' long' : ''}">${s.title}${s.ar ? `<span class="ar">(${s.ar})</span>` : ''}</div>` : '';
   let inner;
   if (layout === 'title' || layout === 'end') inner = s.body;
   else if (layout === 'wide') inner = titleSign + s.body;
