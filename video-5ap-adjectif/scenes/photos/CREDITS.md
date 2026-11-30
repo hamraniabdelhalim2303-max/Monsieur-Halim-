@@ -6,12 +6,8 @@
 |---|---|---|---|
 | `lion-majestueux.jpg` | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:002_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg |
 | `lion-rocher.jpg` | Giles Laurent | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg |
-| `lions-rocher.jpg` | derivative work: Escarlati (talk)
-Lions_on_rock.jpg: William Warby from London, England | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Lions_on_rock-2.jpg |
 | `lion-portrait.jpg` | Diego Delso | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Le%C3%B3n_(Panthera_leo),_parque_nacional_del_lago_Nakuru,_Kenia,_2024-05-18,_DD_59.jpg |
 | `lion-herbe.jpg` | Diego Delso | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Le%C3%B3n_(Panthera_leo),_reserva_natural_Mas%C3%A1i_Mara,_Kenia,_2024-05-20,_DD_32.jpg |
-| `lionceau.jpg` | David Dennis | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Lion_Cub_with_Mother_in_the_Serengeti.jpg |
-| `guepard.jpg` | Malene Thyssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Gepardjagt1_(Acinonyx_jubatus).jpg |
 | `singe.jpg` | Diego Delso | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cercopiteco_verde_(Chlorocebus_pygerythrus),_parque_nacional_del_lago_Nakuru,_Kenia,_2024-05-18,_DD_25.jpg |
 | `elephant-petit.jpg` | Bernard DUPONT from FRANCE | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:African_Elephants_(Loxodonta_africana)_calf_with_mother_(16710874753).jpg |
 | `elephants-famille.jpg` | Derek Keats | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:African_elephant_family_in_Kruger_National_Park._-_52788092613.jpg |

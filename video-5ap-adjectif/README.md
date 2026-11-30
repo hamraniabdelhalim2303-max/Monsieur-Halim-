@@ -15,3 +15,9 @@ Thème : les animaux sauvages · Durée cible : 14 min 50 · 16:9, 1920 × 1080
 ## Points à fournir par l'enseignant
 - **Logo original** Monsieur Halim (le cartouche « logo original ici » est un emplacement, pas le logo).
 - Voix off : enregistrer à partir de la narration du scénario (FR puis AR dans les passages indiqués).
+
+## Scènes séparées (photos libres)
+`scenes/out/` contient les **16 scènes finales en 1920×1080** (photo réelle + texte corrigé + code couleur), prêtes pour le montage. Elles sont aussi visibles dans l'animatique (bouton « Version scènes photo »).
+- Régénérer : `cd scenes && node render.js` (Playwright).
+- **Crédits obligatoires** dans la description YouTube : `scenes/photos/CREDITS.md`.
+- Logo : la zone en haut à droite est laissée libre pour poser le logo original au montage.
